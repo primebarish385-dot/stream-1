@@ -104,7 +104,7 @@ export function generatePlayerHTML(
           <input type="range" class="setting-slider" id="opacity-slider" min="10" max="100" value="60" oninput="document.getElementById('opacity-val').innerText = this.value+'%'; updateOpacity(this.value)">
         </div>
 
-        <p class="setting-hint">Tap & hold the floating menu for 0.5s to drag and reposition it.</p>
+        <p class="setting-hint">Tap & hold the floating menu for 1s to drag and reposition it.</p>
       </div>
 
     </div>
