@@ -1,5 +1,3 @@
-# Streamov Player API
-
 ## 🛣️ Endpoints
 
 ### Main Routes
