@@ -73,5 +73,5 @@ export const CONFIG = {
   ],
 
   // 🆔 ID Mapper
-  MAPPER_BASE_URL: 'https://id-mapper-api-v2.onrender.com'
+  MAPPER_BASE_URL: 'https://id-mapper-api-d8fj.onrender.com'
 };
